@@ -110,7 +110,7 @@ PCA → 2D Visualization
         ↓
 Cluster Interpretation
         ↓
-Business Insights & Recommendations
+  Recommendations
 ```
 
 ---
@@ -203,26 +203,26 @@ The Silhouette Score measures how similar each point is to its own cluster vs. n
 
 ### Cluster Profiles
 
-| Cluster | Name | Avg Reactions | Avg Comments | Avg Shares | Key Content |
+| Cluster | Name | Avg Reactions | Avg Comments | Avg Shares | Key Characteristics |
 |---|---|---|---|---|---|
-| 0 | 🔵 Low Engagement Posts | Low | Low | Low | Links, plain statuses |
-| 1 | 🟢 High Engagement Posts | Medium-High | Medium | Medium | Photos |
-| 2 | 🟠 Viral Content | Very High | High | Very High | Videos |
-| 3 | 🔴 Emotion-Driven Content | Medium | Low-Medium | Low | Photos with emotional appeal |
+| 0 | 🟢 High Engagement Posts | Medium | High | Medium | Posts with consistent audience interaction and strong comment activity |
+| 1 | 🟠 Viral Content | Very High | High | Very High | Highly popular posts with exceptional reactions and sharing activity |
+| 2 | 🔵 Low Engagement Posts | Low-Medium | Very Low | Very Low | Regular posts with limited interaction and weak audience engagement |
+| 3 | 🔴 Discussion-Driven Content | Medium | Extremely High | Medium | Posts that strongly encourage conversations and user discussions |
 
 ### Cluster Interpretations
 
-- **Cluster 0 — Low Engagement Posts 🔵**  
-  The largest cluster. Posts that generate minimal interaction across all metrics. Predominantly links and plain text statuses that the Facebook algorithm deprioritizes.
+- **Cluster 0 — High Engagement Posts 🟢**  
+  These posts generate strong and consistent audience interaction through reactions, comments, and shares. They represent reliable content that maintains a good level of engagement among users.
 
-- **Cluster 1 — High Engagement Posts 🟢**  
-  Consistent performers. Photo-based posts that reliably attract above-average reactions and meaningful comment threads.
+- **Cluster 1 — Viral Content 🟠**  
+  These are highly popular posts with exceptionally high reactions, comments, and shares. Their strong sharing activity allows them to achieve wider reach and higher visibility compared to other content groups.
 
-- **Cluster 2 — Viral Content 🟠**  
-  Rare but transformative. Video-dominated posts with exceptional share counts that amplify reach far beyond the seller's organic following.
+- **Cluster 2 — Low Engagement Posts 🔵**  
+  This is the largest cluster, representing regular posts with limited audience interaction. These posts receive fewer comments and shares, indicating weak engagement and low content propagation.
 
-- **Cluster 3 — Emotion-Driven Content 🔴**  
-  Posts sparking loves, wows, and hahas rather than simple likes. Strong emotional resonance even at moderate overall engagement levels, indicating deep audience connection.
+- **Cluster 3 — Discussion-Driven Content 🔴**  
+  These posts are characterized by extremely high comment activity and discussion intensity. They successfully encourage conversations and debates, making them effective at driving active user participation.
 
 ---
 
@@ -306,14 +306,9 @@ jupyter notebook facebook_live_sellers_clustering.ipynb
 ```
 
 ---
+## 👤 Author
 
-## 📄 License
+ Data Scientist | ML Engineer  
 
-This project is licensed under the MIT License. Dataset is publicly available via the UCI Machine Learning Repository.
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mariam-kedr-mariamahmed)
 ---
-
-<p align="center">
-  Made with ❤️ using Python · Scikit-Learn · Seaborn<br/>
-  <i>Facebook Live Sellers Engagement Clustering — Portfolio Project</i>
-</p>
